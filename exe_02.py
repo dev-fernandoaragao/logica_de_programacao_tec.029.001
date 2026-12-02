@@ -14,20 +14,22 @@
 # entrada de dados
 
 nome = input("Informe seu nome: ").title().strip()
-massa = float(input("Informe a massa muscular: ").replace(",","."))
-altura = float(input("Informe sua altura: ").replace(",","."))
-imc = massa/(altura * altura)
+massa = float(input("Informe a massa em kg: ").replace(",","."))
+altura = float(input("Informe a altura em metros: ").replace(",","."))
+imc = massa/(altura **2)
+
+print(f"{nome}, seu IMC é {imc:.2f}")
 
 # estrutura de decisão
 if imc < 18.5:
-    print(f"{nome} está abaixo do peso")
+    print(f"Você está abaixo do peso.")
 elif imc < 25:
-    print(f"{nome} está no peso ideal")
+    print(f"Você está no peso ideal.")
 elif imc < 30:
-    print(f"{nome} está acima do peso")
+    print(f"Você está acima do peso.")
 elif imc < 35:
-    print(f"{nome} está obeso")
+    print(f"Você está obeso")
 elif imc < 40:
-    print(f"{nome} está com obesidade nível 2")
+    print(f"Você está com obesidade nível 2.")
 else:
-    print(f"{nome} está com obesidade mórbida")
+    print(f"Você está com obesidade mórbida.")
