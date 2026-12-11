@@ -1,14 +1,14 @@
 import os
 
 
-os.system('cls')
+os.system("cls")
 
 nome = input("Infome seu nome: ").strip().title()
-idade = int(input('Infome sua idade'))
+idade = int(input("Infome sua idade"))
 idade_minima = 0
 filme = None
 
-os.system('cls')
+os.system("cls")
 
 while True:
     print("Sala 1 - A roda Quadrada - Livre")
@@ -17,12 +17,12 @@ while True:
     print("Sala 4 - As Tranças do Rei Careca - 16 anos")
     print("Sala 5 - A vingança do Peixe Frito - 18 anos")
     sala = input("Informe a sala: ").strip()
-    os.system ('cls')
+    os.system ("cls")
     match sala:
-        case"1":
+        case "1":
             filme = "A Roda Quadrada"
             idade_minima = idade
-        case"2":
+        case "2":
             filme = "A Volta dos Que Não Foram"
             idade_minima = 12
         case "3":
@@ -37,14 +37,14 @@ while True:
         case _:
             print("Sala inexistente")
             continue
-if idade >= idade_minima:
-    print(f"Ingresso para {filme} liberado.")
-    print("Tenha um bom filme! 🎞️")
-    break
-else:
-    print(f"Ingresso para {filme} proibido para {nome}.")
-    print("Favor escolher outro filme.")
-    continue
+    if idade >= idade_minima:
+        print(f"Ingresso para {filme} liberado.")
+        print("Tenha um bom filme! 🎞️")
+        break
+    else:
+        print(f"Ingresso para {filme} proibido para {nome}.")
+        print("Favor escolher outro filme.")
+        continue
 
 # TODO: exe_03.py
 # Crie um programa para um cinema, onde o usuário informa o nome
